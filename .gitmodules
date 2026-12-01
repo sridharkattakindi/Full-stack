@@ -13,3 +13,9 @@
 [submodule "microservices/Eureka"]
 	path = grp-ecommerce/Eureka
 	url = git@github.com:sridharkattakindi/Eureka.git
+[submodule "grp-book/book-consumer-service"]
+	path = grp-book/book-consumer-service
+	url = https://github.com/sridharkattakindi/book-consumer-service.git
+[submodule "grp-book/book-producer-service"]
+	path = grp-book/book-producer-service
+	url = https://github.com/sridharkattakindi/book-producer-service.git
